@@ -1,0 +1,30 @@
+*.db
+*.log
+claude_desktop_config.json
+whatsapp.log
+bridge.log
+
+# Build artifacts
+whatsapp-bridge/whatsapp-bridge
+whatsapp-bridge/whatsapp-bridge.exe
+whatsapp-bridge/whatsapp-bridge.exe.new
+whatsapp-bridge/wa-bridge.exe
+whatsapp-bridge/store/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+whatsapp-mcp-server/.venv/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.idea/
+.vscode/
+
+# Personal
+launch-bridge.bat
